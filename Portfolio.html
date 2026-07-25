@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio-Aditya</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Custom Colors Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cyan: '#00F2FE',
+              purple: '#9B51E0',
+              darkBg: '#080C14',
+              cardBg: '#0F172A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-grid-pattern relative min-h-screen">
+
+  <!-- ==================== 1. NAVBAR ==================== -->
+  <header class="sticky-top bg-[#080C14]/80 backdrop-blur-md border-b border-slate-800/60 z-50">
+    <nav class="navbar navbar-expand-lg container px-3 py-3">
+      <a class="navbar-brand text-2xl font-bold tracking-tight text-white flex items-center gap-1" href="#">
+        <span class="text-gradient">Portfolio</span>
+      </a>
+
+      <button class="navbar-toggler text-slate-400 border-slate-700 focus:shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end mt-3 mt-lg-0" id="navbarNav">
+        <ul class="navbar-nav items-center gap-lg-4 text-sm font-medium">
+          <li class="nav-item"><a class="nav-link text-slate-300 hover:text-cyan-400 transition" href="#about"><span class="text-cyan-400 font-mono">01.</span> About</a></li>
+          <li class="nav-item"><a class="nav-link text-slate-300 hover:text-cyan-400 transition" href="#skills"><span class="text-cyan-400 font-mono">02.</span> Skills</a></li>
+          <li class="nav-item"><a class="nav-link text-slate-300 hover:text-cyan-400 transition" href="#projects"><span class="text-cyan-400 font-mono">03.</span> Projects</a></li>
+          <li class="nav-item"><a class="nav-link text-slate-300 hover:text-cyan-400 transition" href="#contact"><span class="text-cyan-400 font-mono">04.</span> Contact</a></li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <a href="#contact" class="px-4 py-2 rounded-full border border-cyan-500/40 text-cyan-400 hover:bg-cyan-500/10 transition inline-block">Let's Talk</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="about" class="min-h-[85vh] flex items-center justify-center py-20 relative">
+      <!-- Glow effect -->
+      <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="container text-center max-w-4xl px-4 z-10">
+        <!-- Status Badge -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-slate-800 bg-slate-900/80 text-xs font-mono text-slate-300 mb-8 shadow-inner">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span>Available for work</span>
+        </div>
+
+        <p class="text-cyan-400 font-mono text-sm tracking-wider mb-3">Hi, my name is</p>
+        <h1 class="text-5xl sm:text-7xl font-extrabold tracking-tight text-white mb-4">
+          Aditya M Manojkumar
+        </h1>
+        <h2 class="text-3xl sm:text-5xl font-bold text-slate-400 mb-6">
+          I build things for the <span class="text-gradient">web</span>
+        </h2>
+
+        <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-10">
+          I'm a full-stack developer specializing in building exceptional digital experiences. 
+          Currently focused on creating accessible, human-centered products.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="#projects" class="px-6 py-3 rounded-lg font-medium text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition flex items-center gap-2 shadow-lg shadow-cyan-500/20">
+            View My Work <i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
+          <a href="#contact" class="px-6 py-3 rounded-lg font-medium text-slate-200 border border-slate-700 bg-slate-900/60 hover:bg-slate-800 transition">
+            Get In Touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SKILLS SECTION ==================== -->
+    <section id="skills" class="py-24 border-t border-slate-800/40">
+      <div class="container px-4">
+        
+        <!-- Section Title -->
+        <div class="flex items-center gap-3 mb-12">
+          <span class="text-cyan-400 font-mono text-lg">02.</span>
+          <h2 class="text-3xl font-bold text-white">Skills & Technologies</h2>
+          <div class="h-[1px] bg-slate-800 flex-grow max-w-xs ml-4"></div>
+        </div>
+
+        <div class="row g-5">
+          <!-- Left Column: Tabs & Bars -->
+          <div class="col-12 col-lg-6">
+            
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap gap-2 mb-8 bg-slate-900/80 p-1.5 rounded-xl border border-slate-800 max-w-md">
+              <button class="skill-tab active flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold bg-cyan-500 text-slate-950 transition" onclick="switchCategory('frontend', this)">
+                <i data-lucide="layout" class="w-4 h-4"></i> Frontend
+              </button>
+              <button class="skill-tab flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition" onclick="switchCategory('backend', this)">
+                <i data-lucide="server" class="w-4 h-4"></i> Backend
+              </button>
+              <button class="skill-tab flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition" onclick="switchCategory('database', this)">
+                <i data-lucide="database" class="w-4 h-4"></i> Database
+              </button>
+              <button class="skill-tab flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition" onclick="switchCategory('other', this)">
+                <i data-lucide="cpu" class="w-4 h-4"></i> Other
+              </button>
+            </div>
+
+            <!-- Progress Bars Container -->
+            <div id="skills-list" class="space-y-6">
+              <!-- Frontend Default Items -->
+              <div>
+                <div class="flex justify-between text-sm font-medium text-slate-300 mb-2">
+                  <span>React / Next.js</span>
+                  <span class="text-cyan-400 font-mono">95%</span>
+                </div>
+                <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+                  <div class="progress-bar-fill h-full rounded-full" style="width: 95%;"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm font-medium text-slate-300 mb-2">
+                  <span>TypeScript</span>
+                  <span class="text-cyan-400 font-mono">92%</span>
+                </div>
+                <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+                  <div class="progress-bar-fill h-full rounded-full" style="width: 92%;"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm font-medium text-slate-300 mb-2">
+                  <span>CSS / Tailwind / Bootstrap</span>
+                  <span class="text-cyan-400 font-mono">90%</span>
+                </div>
+                <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+                  <div class="progress-bar-fill h-full rounded-full" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm font-medium text-slate-300 mb-2">
+                  <span>Vue.js</span>
+                  <span class="text-cyan-400 font-mono">78%</span>
+                </div>
+                <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+                  <div class="progress-bar-fill h-full rounded-full" style="width: 78%;"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Tech Stack Badges & Learning Card -->
+          <div class="col-12 col-lg-6 space-y-8">
+            
+            <!-- Tech Stack Pills -->
+            <div>
+              <h3 class="text-lg font-semibold text-white flex items-center gap-2 mb-4">
+                <i data-lucide="smartphone" class="w-5 h-5 text-cyan-400"></i> Tech Stack
+              </h3>
+              <div class="flex flex-wrap gap-2.5">
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Figma <span class="text-slate-500">· Design</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Framer Motion <span class="text-slate-500">· Animation</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Three.js <span class="text-slate-500">· 3D</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Socket.io <span class="text-slate-500">· Real-time</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Jest <span class="text-slate-500">· Testing</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Cypress <span class="text-slate-500">· E2E</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Stripe <span class="text-slate-500">· Payments</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Firebase <span class="text-slate-500">· BaaS</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Vercel <span class="text-slate-500">· Deploy</span></span>
+                <span class="px-3.5 py-1.5 rounded-xl border border-slate-800 bg-slate-900/60 text-xs font-medium text-slate-300">Linux <span class="text-slate-500">· OS</span></span>
+              </div>
+            </div>
+
+            <!-- Currently Learning Box -->
+            <div class="p-6 rounded-2xl bg-gradient-to-br from-slate-900/90 to-purple-950/20 border border-slate-800">
+              <h4 class="text-base font-semibold text-white flex items-center gap-2 mb-3">
+                <i data-lucide="book-open" class="w-5 h-5 text-cyan-400"></i> Currently Learning
+              </h4>
+              <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                I'm always expanding my skill set. Currently diving deep into cutting-edge technologies:
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-purple-900/40 text-purple-300 border border-purple-800/50">Rust</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-purple-900/40 text-purple-300 border border-purple-800/50">Web3</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-purple-900/40 text-purple-300 border border-purple-800/50">Machine Learning</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-purple-900/40 text-purple-300 border border-purple-800/50">WebAssembly</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROJECTS SECTION ==================== -->
+    <section id="projects" class="py-24 border-t border-slate-800/40">
+      <div class="container px-4">
+        
+        <!-- Section Title -->
+        <div class="flex items-center gap-3 mb-16">
+          <span class="text-cyan-400 font-mono text-lg">03.</span>
+          <h2 class="text-3xl font-bold text-white">Featured Projects</h2>
+          <div class="h-[1px] bg-slate-800 flex-grow max-w-xs ml-4"></div>
+        </div>
+
+        <!-- Featured Project 1 -->
+        <div class="row align-items-center gy-4 mb-20">
+          <div class="col-12 col-lg-5 order-2 order-lg-1">
+            <span class="text-xs font-mono text-cyan-400 uppercase tracking-widest">Featured Project</span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-white mt-1 mb-4 flex items-center gap-2">
+              Task Management App <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-400"></i>
+            </h3>
+
+            <!-- Card text description -->
+            <div class="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 text-slate-300 text-sm leading-relaxed mb-6 shadow-xl relative z-10 border-l-2 border-l-cyan-400">
+              A collaborative project management tool with real-time updates, drag-and-drop functionality, team workspaces, and detailed analytics dashboard.
+            </div>
+
+            <!-- Tech Pills -->
+            <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs text-cyan-300">
+              <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800">React</span>
+              <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800">Node.js</span>
+              <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800">Socket.io</span>
+              <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800">MongoDB</span>
+            </div>
+
+            <!-- Action Link -->
+            <a href="#" class="inline-flex items-center justify-center p-2.5 rounded-lg border border-slate-800 bg-slate-900 text-slate-300 hover:text-cyan-400 transition">
+              <i data-lucide="external-link" class="w-5 h-5"></i>
+            </a>
+          </div>
+
+          <div class="col-12 col-lg-7 order-1 order-lg-2">
+            <div class="relative group rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/60 aspect-video flex items-center justify-center">
+              <div class="absolute top-4 right-4 z-20">
+                <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-400 border border-cyan-500/30 text-xs font-semibold flex items-center gap-1">
+                  <i data-lucide="star" class="w-3.5 h-3.5"></i> Featured
+                </span>
+              </div>
+              <i data-lucide="folder" class="w-16 h-16 text-slate-700 group-hover:scale-110 transition duration-300"></i>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 5. CONTACT SECTION ==================== -->
+    <section id="contact" class="py-24 border-t border-slate-800/40">
+      <div class="container px-4">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <h2 class="text-4xl sm:text-5xl font-extrabold text-white mb-4">
+            Get In <span class="text-gradient">Touch</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base">
+            I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+          </p>
+        </div>
+
+        <div class="row g-4 max-w-5xl mx-auto">
+          
+          <!-- Contact Info Cards -->
+          <div class="col-12 col-md-5 space-y-4">
+            
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800/80 flex items-center gap-4">
+              <div class="p-3 rounded-lg bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 font-medium">Email</p>
+                <p class="text-sm font-semibold text-white">hello@example.com</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800/80 flex items-center gap-4">
+              <div class="p-3 rounded-lg bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 font-medium">Location</p>
+                <p class="text-sm font-semibold text-white">San Francisco, CA</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800/80 flex items-center gap-4">
+              <div class="p-3 rounded-lg bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 font-medium">Phone</p>
+                <p class="text-sm font-semibold text-white">+91 8086342911</p>
+              </div>
+            </div>
+
+            <a href="mailto:hello@example.com" class="w-full py-3.5 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 font-semibold flex items-center justify-center gap-2 transition shadow-lg shadow-cyan-500/10">
+              Say Hello <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-12 col-md-7">
+            <form class="p-6 sm:p-8 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-4">
+              <div class="row g-3">
+                <div class="col-12 col-sm-6">
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Name</label>
+                  <input type="text" placeholder="Aditya" class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-slate-800 text-slate-200 text-sm focus:outline-none focus:border-cyan-500 transition">
+                </div>
+                <div class="col-12 col-sm-6">
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Email</label>
+                  <input type="email" placeholder="aditya@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-slate-800 text-slate-200 text-sm focus:outline-none focus:border-cyan-500 transition">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Message</label>
+                <textarea rows="4" placeholder="Your message..." class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-slate-800 text-slate-200 text-sm focus:outline-none focus:border-cyan-500 transition resize-none"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-xl btn-gradient text-white font-semibold flex items-center justify-center gap-2 transition shadow-lg">
+                Send Message <i data-lucide="send" class="w-4 h-4"></i>
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 6. FOOTER ==================== -->
+  <footer class="py-8 border-t border-slate-800/60 bg-[#060910]">
+    <div class="container px-4">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="text-lg font-bold text-gradient">Portfolio</span>
+          <p class="text-xs text-slate-500 mt-0.5">Building digital experiences</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a href="#" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-cyan-400 transition">
+            <i data-lucide="github" class="w-4 h-4"></i>
+          </a>
+          <a href="#" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-cyan-400 transition">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
+          </a>
+          <a href="#" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-cyan-400 transition">
+            <i data-lucide="twitter" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-4 text-xs text-slate-400">
+          <span>Built with <i data-lucide="heart" class="w-3.5 h-3.5 inline text-cyan-400"></i> by John Doe</span>
+          <a href="#about" class="p-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-white transition">
+            <i data-lucide="arrow-up" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-slate-800/40 flex flex-col sm:flex-row justify-between text-xs text-slate-500 font-mono gap-2">
+        <span>© 2024 All rights reserved.</span>
+        <div class="flex gap-4">
+          <a href="#" class="hover:text-slate-400 transition">Privacy</a>
+          <a href="#" class="hover:text-slate-400 transition">Terms</a>
+          <a href="#" class="hover:text-slate-400 transition">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script for Icons & Interactive Tabs -->
+  <script>
+    lucide.createIcons();
+
+    const skillsData = {
+      frontend: [
+        { name: 'React / Next.js', percent: '95%' },
+        { name: 'TypeScript', percent: '92%' },
+        { name: 'CSS / Tailwind / Bootstrap', percent: '90%' },
+        { name: 'Vue.js', percent: '78%' }
+      ],
+      backend: [
+        { name: 'Node.js / Express', percent: '88%' },
+        { name: 'Python / Django', percent: '82%' },
+        { name: 'REST & GraphQL APIs', percent: '90%' },
+        { name: 'Microservices Architecture', percent: '75%' }
+      ],
+      database: [
+        { name: 'PostgreSQL / MySQL', percent: '85%' },
+        { name: 'MongoDB', percent: '88%' },
+        { name: 'Redis', percent: '80%' },
+        { name: 'Prisma ORM', percent: '90%' }
+      ],
+      other: [
+        { name: 'Git / GitHub CI/CD', percent: '92%' },
+        { name: 'Docker / Kubernetes', percent: '78%' },
+        { name: 'AWS Cloud Services', percent: '80%' },
+        { name: 'Unit / E2E Testing', percent: '85%' }
+      ]
+    };
+
+    function switchCategory(category, element) {
+      document.querySelectorAll('.skill-tab').forEach(btn => {
+        btn.classList.remove('bg-cyan-500', 'text-slate-950');
+        btn.classList.add('text-slate-400');
+      });
+      element.classList.add('bg-cyan-500', 'text-slate-950');
+      element.classList.remove('text-slate-400');
+
+      const container = document.getElementById('skills-list');
+      const items = skillsData[category];
+      
+      container.innerHTML = items.map(skill => `
+        <div>
+          <div class="flex justify-between text-sm font-medium text-slate-300 mb-2">
+            <span>${skill.name}</span>
+            <span class="text-cyan-400 font-mono">${skill.percent}</span>
+          </div>
+          <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+            <div class="progress-bar-fill h-full rounded-full" style="width: ${skill.percent};"></div>
+          </div>
+        </div>
+      `).join('');
+    }
+  </script>
+</body>
+</html>

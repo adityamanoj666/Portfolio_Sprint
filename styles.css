@@ -1,0 +1,53 @@
+/* Custom Styling for Dark Theme & Effects */
+body {
+  background-color: #080C14;
+  color: #F8FAFC;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Background Grid Overlay Pattern */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Cyan to Purple Gradient Text Utility */
+.text-gradient {
+  background: linear-gradient(135deg, #00F2FE 0%, #4FACFE 50%, #9B51E0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Submit Button Gradient */
+.btn-gradient {
+  background: linear-gradient(90deg, #00F2FE 0%, #9B51E0 100%);
+  transition: opacity 0.2s ease;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+/* Skill Progress Bar Fill Gradient */
+.progress-bar-fill {
+  background: linear-gradient(90deg, #00F2FE 0%, #9B51E0 100%);
+}
+
+/* Custom Styled Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080C14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00F2FE;
+}
